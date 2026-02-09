@@ -1,0 +1,3 @@
+Stargazer is a project by CodaBool. Others have forked and make their own changes. Here is a known list of those forked projects:
+
+https://the-cartographer.vercel.app
