@@ -1,4 +1,4 @@
-For the hex colors I recommend using this <a href="https://colorpicker.dev" target="_blank">color picker</a>. You can adjust the transparency with the bottom slider. Only copy the left hex color value (#ff0000 or with alpha #ff0000ad)
+For the hex colors I recommend using this <a href="https://colorpicker.dev" rel="noopener" target="_blank">color picker</a>. You can adjust the transparency with the bottom slider. Only copy the left hex color value (#ff0000 or with alpha #ff0000ad)
 
 | key | purpose | required | format | galaxy |
 | --- | --- | --- | --- | --- |
