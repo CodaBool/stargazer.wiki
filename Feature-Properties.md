@@ -1,3 +1,5 @@
+[Recommended hex color picker](https://htmlcolorcodes.com/color-picker/)
+
 | key | purpose | required | format | galaxy |
 | --- | --- | --- | --- | --- |
 | name | Display name | 🚩   | text |    |
