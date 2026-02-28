@@ -1,4 +1,4 @@
-| key | purpose | required | type | galaxy |
+| key | purpose | required | format | galaxy |
 | --- | --- | --- | --- | --- |
 | name | Display name | 🚩   | text |    |
 | type | Category and icon | 🚩   | text |    |
