@@ -1,4 +1,4 @@
-There are currently two quest modules integrated. Click on either to begin.
+There are currently support for two quest modules. Click on either to begin.
 
 
 <details>
