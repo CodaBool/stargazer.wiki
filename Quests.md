@@ -26,6 +26,7 @@ If the quest was given objectives. They will also be viewable from hovering the 
 
 <details>
   <summary>Campaign Codex</summary>
+
 [package link](https://foundryvtt.com/packages/campaign-codex)
 <br/>
 
