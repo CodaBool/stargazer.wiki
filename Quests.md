@@ -30,6 +30,7 @@ If the quest was given objectives. They will also be viewable from hovering the 
 [package link](https://foundryvtt.com/packages/campaign-codex)
 <br/>
 
+---
 
 > [!CAUTION]
 > Campaign Codex has done an update which reworks their UI. My code is currently broken and requires fixing at this time.
