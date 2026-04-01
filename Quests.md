@@ -30,6 +30,9 @@ If the quest was given objectives. They will also be viewable from hovering the 
 [package link](https://foundryvtt.com/packages/campaign-codex)
 <br/>
 
+> [!CAUTION]
+> Campaign Codex has done an update which reworks their UI. My code is currently broken and requires fixing at this time.
+
 1. Open a codex that can have quests. At the time of writing that is one of: `Locations`, `NPC`, `Regions`, `Entries`
 2. Go to the `Stargazer` section
 3. `Add Map`
